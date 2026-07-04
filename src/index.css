@@ -1,0 +1,27 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0px;
+}
+
+.primary-btn {
+  background-color: rgb(100, 100, 240);
+  color: white;
+  padding: 12px 20px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+input {
+  padding: 12px 15px;
+  border-width: 1px;
+  border-color: rgb(148, 145, 145);
+  border-radius: 10px;
+}

@@ -1,0 +1,9 @@
+.chat-container {
+  height: 100%;
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px
+}
